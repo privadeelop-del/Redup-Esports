@@ -1,6 +1,88 @@
+
 media:
   input: assets
   output: /assets
+
+content:
+  - name: homepage
+    label: Homepage & Slider
+    type: file
+    path: content/homepage.json
+    format: json
+    fields:
+      - name: hero_title
+        type: string
+      - name: subtitle
+        type: string
+      - name: rotation_seconds
+        type: number
+      - name: slides
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+          - name: subtitle
+            type: string
+          - name: image
+            type: image
+
+  - name: teams
+    label: Season 3 - Teams
+    type: file
+    path: content/teams.json
+    format: json
+    list: true
+    fields:
+      - name: team_name
+        type: string
+      - name: logo
+        type: image
+      - name: captain
+        type: string
+
+  - name: players
+    label: Players Ranking
+    type: file
+    path: content/players.json
+    format: json
+    list: true
+    fields:
+      - name: player
+        type: string
+      - name: team
+        type: string
+      - name: points
+        type: number
+      - name: kills
+        type: number
+
+  - name: advertisements
+    label: Sponsors & Advertisements
+    type: file
+    path: content/ads.json
+    format: json
+    list: true
+    fields:
+      - name: sponsor_name
+        type: string
+      - name: image
+        type: image
+      - name: link
+        type: string
+      - name: active
+        type: boolean
+
+  - name: links
+    label: Registration & Point Table
+    type: file
+    path: content/links.json
+    format: json
+    fields:
+      - name: registration_url
+        type: string
+      - name: point_table_url
+        type: string
 
 settings:
   content:
