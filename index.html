@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808"><meta name="description" content="RedUp Esports — PUBG Mobile tournaments.">
+  <title>RedUp Esports | Official</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">R<span>U</span></span><span class="brand-word">REDUP<small>ESPORTS</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home" data-page-link="home">HOME</a><a href="#tournaments" data-page-link="tournaments">TOURNAMENTS</a><a href="#rankings" data-page-link="rankings">RANKINGS</a><a href="#teams" data-page-link="teams">SEASON 3</a><a href="#news" data-page-link="news">NEWS</a><a href="#about" data-page-link="about">ABOUT</a>
+    </nav>
+    <button class="admin-open" id="adminOpen">⚙ ADMIN</button>
+  </header>
+  <main id="sitePages">
+    <section class="page-section active-page" id="home" data-page="home">
+      <section class="hero">
+        <div class="hero-text"><div class="eyebrow"><span></span> REDUP ESPORTS PRESENTS</div><div class="season-lockup hero-slide-title"><span>SEASON</span><b>03</b></div><p class="hero-tagline hero-slide-subtitle">THE NEXT BATTLE BEGINS.</p><p class="hero-slide-detail">PUBG MOBILE • PAKISTAN</p><div class="hero-slide-dots" id="heroSlideDots"><button class="active" aria-label="Slide 1"></button></div>
+          <div class="hero-stats"><div><i>♜</i><span>PRIZE POOL<strong>PKR 15,000</strong></span></div></div>
+          <a class="button button-red" href="#tournaments">VIEW TOURNAMENT <span>→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="hero-slash slash-one"></div><div class="hero-slash slash-two"></div><div class="soldier-silhouette"><span class="helmet"></span><span class="body"></span></div><div class="hero-stamp">PUBG<br><small>MOBILE</small></div><div class="hero-index">01 <span>02</span> 03</div></div>
+        <div class="hero-bottomline">INDEPENDENT PUBG MOBILE COMPETITION <span>•</span> PAKISTAN</div>
+      </section>
+      <div class="home-note"><span>REDUP ESPORTS</span><p>Compete. Rise. Conquer.</p></div><div class="home-quicklinks"><a href="#tournaments"><span>01</span><b>UPCOMING TOURNAMENT</b><small>Season 3 details & announcements</small><i>↗</i></a><a href="#teams"><span>02</span><b>SEASON 3 TEAMS</b><small>Squads and player rankings</small><i>↗</i></a><a href="#rankings"><span>03</span><b>LEADERBOARD</b><small>Follow competitive standings</small><i>↗</i></a></div>
+    </section>
+
+    <section class="page-section" id="tournaments" data-page="tournaments">
+      <div class="page-intro"><span class="eyebrow">WHAT'S NEXT</span><h1>UPCOMING <em>TOURNAMENT</em></h1><p>All tournament announcements and previous champions in one place.</p></div>
+      <div class="single-feature"><article class="upcoming-card"><div class="upcoming-art"><div class="mini-brand">REDUP ESPORTS <span>PRESENTS</span></div><strong>SEASON <b>03</b></strong><span class="mini-slogan">THE NEXT BATTLE BEGINS</span></div><div class="upcoming-info"><span class="status-pill">UPCOMING</span><p>◷ &nbsp; DATE TBA</p><p>🏆 &nbsp; PKR 15,000</p><a class="button button-outline" id="registrationLink" href="#" hidden>REGISTER / DETAILS →</a><span class="muted-label" id="registrationPlaceholder">REGISTRATION LINK WILL BE ADDED SOON</span></div></article></div>
+      <div class="champions-block full-block"><div class="section-heading"><h2>HALL OF <em>CHAMPIONS</em></h2><span class="heading-rule"></span></div><div class="champion-cards">
+        <article class="champion-card poster-s1"><div class="poster-kicker">REDUP ESPORTS • SEASON 1</div><div class="poster-icon">♛</div><div class="poster-title">TDM<br>CHAMPIONS</div><div class="poster-winner">SNRPIKA</div><div class="poster-prize">PRIZE POOL · PKR 3,000</div></article>
+        <article class="champion-card poster-s2"><div class="poster-kicker">REDUP ESPORTS • SEASON 2</div><div class="poster-icon">♜</div><div class="poster-title">CLASSIC<br>CHAMPIONS</div><div class="poster-winner">TEAM TX ESPORTS</div><div class="poster-prize">PRIZE POOL · PKR 8,000</div></article>
+        <article class="champion-card poster-elite"><img src="assets/team-prime-champions-poster.jpg" alt="Team Prime Esports champions poster"><div class="champion-overlay"><span>ELITE CHAMPIONSHIP S1</span><strong>TEAM PRIME ESPORTS</strong><small>CHAMPIONS · PKR 6,000</small></div></article>
+      </div></div>
+      <div class="sponsor-strip"><div class="sponsor-title">PARTNERS <i></i></div><div class="ad-slots" id="adSlots"><div class="sponsor-placeholder">YOUR BRAND HERE</div><div class="sponsor-placeholder">SPONSOR / PARTNER</div></div><a href="mailto:redupesports@gmail.com">PARTNER WITH REDUP ESPORTS ↗</a></div>
+    </section>
+
+    <section class="page-section" id="rankings" data-page="rankings"><div class="page-intro"><span class="eyebrow">THE LEADERBOARD</span><h1>COMPETITIVE <em>RANKINGS</em></h1><p>Season standings and player statistics.</p></div><div class="ranking-preview"><div class="ranking-tabs"><span class="tab-active">TEAM STANDINGS</span><span>PLAYER RANKINGS</span></div><div class="empty-state"><span class="empty-cross">＋</span><strong>RANKINGS WILL APPEAR HERE</strong><p>Standings and player statistics will be published when tournament matches begin.</p></div></div><div class="pointable-area" id="pointableArea" hidden><a id="pointableLink" target="_blank" rel="noopener">OPEN POINT TABLE ↗</a></div></section>
+
+    <section class="page-section" id="teams" data-page="teams"><div class="page-intro season3-intro"><span class="eyebrow">REDUP ESPORTS • SEASON 03</span><h1>SEASON <em>03</em></h1><p>Teams competing this season and individual player standings.</p></div><div class="season-tabs"><button class="season-tab active" data-season-tab="seasonTeams">TEAMS</button><button class="season-tab" data-season-tab="seasonPlayers">PLAYERS RANKING</button></div><div class="teams-preview season-panel active" id="seasonTeams"><div class="team-search"><input id="teamSearch" type="search" placeholder="Search Season 3 teams..." aria-label="Search Season 3 teams"><span>⌕</span></div><div class="season-grid" id="seasonTeamList"><article class="season-empty"><b>TEAMS WILL BE ANNOUNCED</b><p>Season 3 registered teams will appear here.</p></article></div></div><div class="teams-preview season-panel" id="seasonPlayers"><div class="season-table-wrap"><table class="season-table"><thead><tr><th>#</th><th>PLAYER</th><th>TEAM</th><th>POINTS</th></tr></thead><tbody id="seasonPlayerList"><tr><td colspan="4" class="season-empty-cell">PLAYER RANKINGS WILL APPEAR HERE</td></tr></tbody></table></div></div></section>
+
+    <section class="page-section" id="news" data-page="news"><div class="page-intro"><span class="eyebrow">LATEST UPDATES</span><h1>NEWS & <em>ANNOUNCEMENTS</em></h1><p>Stay updated with RedUp Esports.</p></div><div class="updates"><article class="update-item"><div class="update-thumb">S<span>03</span></div><div><span class="news-tag">TOURNAMENT</span><h3>RedUp Esports Season 3 is coming soon.</h3><p>Registration details and tournament schedule will be announced here.</p></div></article><article class="update-item"><div class="update-thumb update-thumb-alt">RU</div><div><span class="news-tag">ORGANIZATION</span><h3>Welcome to the official RedUp Esports website.</h3><p>Follow our channels for tournament news and match updates.</p></div></article></div></section>
+
+    <section class="page-section" id="about" data-page="about"><div class="about-band"><div><span class="eyebrow">INDEPENDENT PUBG MOBILE TOURNAMENT ORGANIZATION</span><h2>PLAY. COMPETE. <em>CONQUER.</em></h2></div><p>RedUp Esports brings competitive PUBG Mobile tournaments to teams ready to prove themselves. Every season is another opportunity to rise.</p></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">R<span>U</span></span><span class="brand-word">REDUP<small>ESPORTS</small></span></a><div class="footer-social"><a href="https://www.instagram.com/redupesports" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://youtube.com/@adeelplayx" target="_blank" rel="noopener">YOUTUBE ↗</a><a href="mailto:redupesports@gmail.com">CONTACT ↗</a></div><div class="copyright">© 2026 REDUP ESPORTS. ALL RIGHTS RESERVED.</div></footer>
+
+  <button class="admin-fab" id="adminFab">⚙</button>
+  <aside class="admin-panel" id="adminPanel" aria-label="Website admin panel" aria-hidden="true">
+    <div class="admin-head"><div><span class="eyebrow">REDUP CONTROL ROOM</span><h2>WEBSITE <em>ADMIN</em></h2></div><button id="adminClose" aria-label="Close admin">✕</button></div>
+    <p class="admin-warning">Browser admin editor: edits save on this device and browser. It is not password-protected and does not sync to your public website. Export backups often.</p>
+    <button class="admin-primary" id="editModeBtn">TURN ON EDIT MODE</button>
+    <div class="admin-group"><h3>PAGE & SECTIONS</h3><label>Current page<select id="pageSelect"></select></label><div class="admin-actions"><button id="addSectionBtn">＋ ADD PAGE</button><button id="addContentBtn">＋ ADD CONTENT BLOCK</button><button class="danger" id="deleteSectionBtn">DELETE CURRENT PAGE</button></div></div>
+    <div class="admin-group"><h3>CONTENT MANAGER</h3><p>Turn on Manage Mode, then select any text, image, card or block on the page. Edit or remove the selected item here.</p><label>Selected text / content<textarea id="selectedText" rows="3" placeholder="Select a text element on the page"></textarea></label><div class="admin-actions"><button id="applySelectedText">SAVE TEXT</button><button id="replaceSelectedImage">REPLACE SELECTED IMAGE</button><button class="danger" id="deleteSelected">DELETE SELECTED ITEM</button></div><p id="selectionStatus" class="admin-help">Nothing selected.</p></div><div class="admin-group"><h3>SEASON 3 ROTATING HERO</h3><label>Slide headline<input id="slideHeadline" type="text" placeholder="UPCOMING SEASON 3"></label><label>Slide subtitle<input id="slideSubtitle" type="text" placeholder="THE NEXT BATTLE BEGINS"></label><label>Slide detail<input id="slideDetail" type="text" placeholder="PUBG MOBILE • PAKISTAN"></label><label>Slide image<input type="file" id="slideImageUpload" accept="image/*"></label><div class="admin-actions"><button id="saveHeroSlide">SAVE CURRENT SLIDE</button><button id="addHeroSlide">＋ ADD SLIDE</button><button class="danger" id="deleteHeroSlide">DELETE SLIDE</button></div><label>Auto-rotate interval<select id="slideInterval"><option value="5">5 seconds</option><option value="7" selected>7 seconds</option><option value="10">10 seconds</option></select></label><p class="admin-help">The homepage rotates through your slides automatically. You can edit, add or remove slides here.</p></div><div class="admin-group"><h3>IMAGES & ADS</h3><p>Use the selected-image button to replace any picture, including hero artwork and sponsor ads.</p><label class="upload-button">UPLOAD SPONSOR / AD IMAGE<input type="file" id="adUpload" accept="image/*" hidden></label><div class="admin-actions"><button id="addAdBtn">＋ ADD AD SLOT</button><button class="danger" id="deleteAdBtn">DELETE LAST AD</button></div></div>
+    <div class="admin-group"><h3>SEASON 3 DATA</h3><div class="admin-actions"><button id="addTeamBtn">＋ ADD TEAM</button><button id="addPlayerBtn">＋ ADD PLAYER</button></div><p class="admin-help">Add teams and player ranking entries. Select a card or row on the page to delete it.</p></div><div class="admin-group"><h3>LINK SETTINGS</h3><label>Google registration form URL<input id="registrationUrl" type="url" placeholder="Paste Google Form link"></label><label>Point table / standings URL<input id="pointableUrl" type="url" placeholder="Paste point table link"></label><button id="saveLinksBtn">SAVE LINKS</button><p class="admin-help">Leave a link blank to hide its button. Add or remove it whenever you want.</p></div>
+    <div class="admin-group"><h3>ANIMATIONS</h3><label class="switch-row"><span>Enable website animations</span><input type="checkbox" id="animationToggle" checked></label><label>Animation speed<select id="animationSpeed"><option value="slow">Slow</option><option value="normal" selected>Normal</option><option value="fast">Fast</option></select></label></div>
+    <div class="admin-group"><h3>BACKUP & RESTORE</h3><div class="admin-actions"><button id="exportBtn">EXPORT BACKUP</button><label class="upload-button">IMPORT BACKUP<input type="file" id="importFile" accept="application/json" hidden></label></div><button class="danger" id="resetBtn">RESET WEBSITE CONTENT</button></div>
+    <div class="admin-foot">Admin mode is a browser-side editor, not a secure multi-user login system. For public live editing across devices, connect a database and authentication.</div>
+  </aside>
+  <div class="admin-backdrop" id="adminBackdrop"></div>
+  <input type="file" id="imagePicker" accept="image/*" hidden>
+  <script src="app.js"></script>
+</body></html>
