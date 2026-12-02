@@ -1,0 +1,7 @@
+media:
+  input: assets
+  output: /assets
+
+settings:
+  content:
+    merge: true
